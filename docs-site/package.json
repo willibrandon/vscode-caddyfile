@@ -18,7 +18,7 @@
   "dependencies": {
     "@astrojs/sitemap": "3.7.3",
     "@astrojs/starlight": "0.42.5",
-    "astro": "7.4.2",
+    "astro": "7.5.2",
     "sharp": "0.35.5"
   },
   "devDependencies": {
@@ -26,8 +26,10 @@
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "overrides": {
+    "css-what": "8.1.0",
     "http-cache-semantics": "4.3.0",
     "postcss-selector-parser": "7.1.6",
+    "semver": "7.8.6",
     "source-map-js": "1.2.2",
     "fast-uri": "4.2.3",
     "undici": "8.12.3",

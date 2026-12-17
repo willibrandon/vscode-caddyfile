@@ -31,11 +31,11 @@ License: `LICENSES/tree-sitter-caddyfile-MIT.txt`
 | Package                                   | License       | Text                                                     |
 | ----------------------------------------- | ------------- | -------------------------------------------------------- |
 | balanced-match@4.0.4                      | MIT           | `LICENSES/balanced-match-4.0.4.txt`                      |
-| brace-expansion@5.0.12                    | MIT           | `LICENSES/brace-expansion-5.0.12.txt`                    |
+| brace-expansion@5.1.6                     | MIT           | `LICENSES/brace-expansion-5.1.6.txt`                     |
 | ignore@7.0.14                             | MIT           | `LICENSES/ignore-7.0.14.txt`                             |
-| minimatch@11.0.4                          | BlueOak-1.0.0 | `LICENSES/minimatch-11.0.4.txt`                          |
-| @isaacs/nonrecursive-glob-match@1.0.3     | BlueOak-1.0.0 | `LICENSES/nonrecursive-glob-match-1.0.3.txt`             |
-| semver@7.8.5                              | ISC           | `LICENSES/semver-7.8.5.txt`                              |
+| minimatch@11.0.13                         | BlueOak-1.0.0 | `LICENSES/minimatch-11.0.13.txt`                         |
+| @isaacs/nonrecursive-glob-match@1.1.0     | BlueOak-1.0.0 | `LICENSES/nonrecursive-glob-match-1.1.0.txt`             |
+| semver@7.8.6                              | ISC           | `LICENSES/semver-7.8.6.txt`                              |
 | vscode-jsonrpc@10.0.0                     | MIT           | `LICENSES/vscode-jsonrpc-10.0.0.txt`                     |
 | vscode-languageclient@11.0.0              | MIT           | `LICENSES/vscode-languageclient-11.0.0.txt`              |
 | vscode-languageserver@11.0.0              | MIT           | `LICENSES/vscode-languageserver-11.0.0.txt`              |
